@@ -98,6 +98,23 @@ Three tasks' skills (`3d-scan-calc`, `lean4-proof`, `video-silence-remover`) nam
 `/root/.claude/skills/`; the skills reach the model under `/skills/`, so the model must follow the
 folder it was given, as with any non-Claude harness in the official runner.
 
+### NOOA agents
+
+`benchmarks/skillsbench/nooa.yaml` (BenchAgent) and `atom.yaml` (Atom) run the with-skill condition with
+[`nooa_agent`](../../responses_api_agents/nooa_agent/README.md), which declares `supports_task_tool_context`:
+
+```bash
+gym eval run --benchmark skillsbench/atom --sandbox opensandbox --skip-unloadable \
+  --exclude-tasks fix-visual-stability --model-type openai_model --model <model> --model-url <url>
+```
+
+The agent hands the task context to NOOA's worker, and the harness binds every skill folder under `/skills` as a
+text skill of the agent. A rollout whose result holds no record of a bound skill fails and is not graded, so a
+NOOA that ignores the folder cannot score as if the task had run with its skills. Both presets set the OpenSandbox
+labels of the OpenHands path (`nemo.nvidia.com/oom-kill: process`, `nemo.nvidia.com/s3-hostpath: 'false'`) and a
+1200-second wait for a task image. They do not install the Maven mirror that path installs (see "Run on Slurm
+through OpenSandbox"), so the Java verifiers download from Maven Central directly.
+
 ### Differences from the official runner
 
 - One task (`bike-rebalance` at the pinned revision) requests `no-network`. The environment server does not

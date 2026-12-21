@@ -39,6 +39,8 @@ CONFIGS = [
     ["benchmarks/gdpval/atom.yaml"],
     ["benchmarks/terminal_bench_4/nooa.yaml"],
     ["benchmarks/terminal_bench_4/bench_agent.yaml"],
+    ["benchmarks/skillsbench/nooa.yaml"],
+    ["benchmarks/skillsbench/atom.yaml"],
     ["benchmarks/officeqa_pro/configs/nooa.yaml"],
     ["benchmarks/officeqa_pro/configs/atom.yaml"],
     ["benchmarks/babyvision_opencode_question_only/nooa.yaml"],
@@ -65,6 +67,7 @@ BENCH_AGENT_KWARGS = {
         "benchmarks/terminal_bench_2_1/nooa.yaml",
         "benchmarks/gdpval/nooa.yaml",
         "benchmarks/terminal_bench_4/bench_agent.yaml",
+        "benchmarks/skillsbench/nooa.yaml",
         "benchmarks/officeqa_pro/configs/nooa.yaml",
         "benchmarks/babyvision_opencode_question_only/bench_agent.yaml",
     )
@@ -77,6 +80,7 @@ ATOM_CONFIGS = {
     "benchmarks/terminal_bench_2_1/atom.yaml": ATOM_ON_A_BENCHMARK,
     "benchmarks/gdpval/atom.yaml": ATOM_ON_A_BENCHMARK,
     "benchmarks/terminal_bench_4/nooa.yaml": ATOM_ON_A_BENCHMARK,
+    "benchmarks/skillsbench/atom.yaml": ATOM_ON_A_BENCHMARK,
     "benchmarks/officeqa_pro/configs/atom.yaml": ATOM_ON_A_BENCHMARK,
     "benchmarks/babyvision_opencode_question_only/nooa.yaml": ATOM_ON_A_BENCHMARK,
 }

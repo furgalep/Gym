@@ -18,6 +18,7 @@ Benchmark configs, one per benchmark and agent:
 | --- | --- | --- | --- |
 | Terminal-Bench 2.1 | `benchmarks/terminal_bench_2_1/nooa.yaml` | `atom.yaml` | Harbor environment server |
 | Terminal-Bench 4 | `benchmarks/terminal_bench_4/bench_agent.yaml` | `nooa.yaml` | Harbor environment server |
+| SkillsBench, with skills | `benchmarks/skillsbench/nooa.yaml` | `atom.yaml` | Harbor environment server |
 | SWE-bench Pro | `benchmarks/swebench/pro/nooa.yaml` | `atom.yaml` | the benchmark's resources server |
 | GDPval | `benchmarks/gdpval/nooa.yaml` | `atom.yaml` | the benchmark's resources server |
 | OfficeQA Pro | `benchmarks/officeqa_pro/configs/nooa.yaml` | `atom.yaml` | the benchmark's resources server |
